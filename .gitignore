@@ -1,0 +1,34 @@
+# =========================
+# React / Node.js
+# =========================
+
+node_modules/
+
+.env
+.env.local
+.env.*.local
+
+dist/
+build/
+
+*.log
+
+.vscode/
+
+# =========================
+# Java / Spring Boot
+# =========================
+
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db

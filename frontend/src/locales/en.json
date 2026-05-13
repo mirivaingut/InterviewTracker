@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "applications": "Applications",
+    "logout": "Logout"
+  },
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "welcome": "Welcome back, Developer!",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up"
+  },
+  "register": {
+    "title": "Register",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign up"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, Developer! 🚀",
+    "subtitle": "Track your job applications and interviews with style",
+    "stats": {
+      "applications": "Total Applications",
+      "interviews": "Interviews Scheduled",
+      "offers": "Offers Received",
+      "pending": "Pending Responses"
+    },
+    "recentActivity": "Recent Activity",
+    "quickActions": "Quick Actions",
+    "addApplication": "Add New Application",
+    "scheduleInterview": "Schedule Interview",
+    "viewGoals": "View Goals"
+  },
+  "applications": {
+    "title": "Job Applications",
+    "subtitle": "Manage and track all your job applications",
+    "addNew": "Add Application",
+    "search": "Search applications...",
+    "filters": "Filters",
+    "applied": "Applied",
+    "nextStep": "Next Step",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "noApplications": "No applications yet",
+    "startApplying": "Start tracking your job applications to see them here",
+    "addFirst": "Add Your First Application"
+  }
+}
