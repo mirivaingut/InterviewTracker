@@ -1,27 +1,21 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/interview_tracker
-    username: interview_tracker
-    password: changeme
-    driver-class-name: org.postgresql.Driver
+    url: jdbc:h2:mem:interview_tracker;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  profiles:
+    active: dev
   jpa:
     hibernate:
       ddl-auto: update
     show-sql: true
     properties:
       hibernate.format_sql: true
-  security:
-    oauth2:
-      client:
-        registration:
-          github:
-            client-id: ${GITHUB_CLIENT_ID:your-github-client-id}
-            client-secret: ${GITHUB_CLIENT_SECRET:your-github-client-secret}
-            scope: user:email
-server:
-  port: 8080
 
 app:
   jwt:
-    secret: change_me_to_a_secure_secret
-    expiration-ms: 3600000
+    secret: mySecretKeyForJWTTokenGenerationAndValidation12345678901234567890
+    expiration-ms: 86400000
+server:
+  port: 8080

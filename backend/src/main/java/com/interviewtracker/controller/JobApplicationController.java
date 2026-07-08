@@ -1,7 +1,7 @@
 package com.interviewtracker.controller;
 
 import com.interviewtracker.model.JobApplication;
-import com.interviewtracker.repository.JobApplicationRepository;
+import com.interviewtracker.service.JobApplicationService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,20 +11,20 @@ import java.util.List;
 @RequestMapping("/api/applications")
 public class JobApplicationController {
 
-    private final JobApplicationRepository jobApplicationRepository;
+    private final JobApplicationService jobApplicationService;
 
-    public JobApplicationController(JobApplicationRepository jobApplicationRepository) {
-        this.jobApplicationRepository = jobApplicationRepository;
+    public JobApplicationController(JobApplicationService jobApplicationService) {
+        this.jobApplicationService = jobApplicationService;
     }
 
     @GetMapping
     public ResponseEntity<List<JobApplication>> getAllApplications() {
-        return ResponseEntity.ok(jobApplicationRepository.findAll());
+        return ResponseEntity.ok(jobApplicationService.getApplicationsForCurrentUser());
     }
 
     @PostMapping
     public ResponseEntity<JobApplication> createApplication(@RequestBody JobApplication application) {
-        JobApplication saved = jobApplicationRepository.save(application);
+        JobApplication saved = jobApplicationService.createApplication(application);
         return ResponseEntity.ok(saved);
     }
 }
